@@ -417,7 +417,7 @@ class ViewModel: ObservableObject {
 
 In Swift concurrency, you often pass data between tasks or actors — which means passing data across threads. If two threads touch the same object at the same time, you get a data race — unpredictable bugs, crashes.
 
-Sendable is a protocol that tells the Swift compiler:
+Sendable is a `Marker` protocol that tells the Swift compiler:
 
 "This type is safe to pass across threads/actors."
 
@@ -444,6 +444,31 @@ struct Config: Sendable {
 class MutableState {   // NOT Sendable ⚠️
     var counter = 0
 }
+```
+
+```
+Rule 1: Use Sendable for models that cross async boundaries:
+struct User: Sendable {}
+
+Rule 2: Do not share mutable classes across tasks.
+final class UnsafeStore {
+    var values: [String] = []
+}
+
+Rule 3: Use actors for shared mutable state:
+actor SafeStore {
+    var values: [String] = []
+}
+
+Rule 4: Use @MainActor for view models and UI state:
+@MainActor
+final class ViewModel {}
+
+Rule 5: Use @Sendable for closures that may execute concurrently:
+let operation: @Sendable () async -> Void
+
+Rule 6: Avoid @unchecked Sendable unless you have real synchronization:
+final class LockedStore: @unchecked Sendable {}
 ```
 
 - Structs with `Sendable` properties are automatically `Sendable`

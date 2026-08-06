@@ -1,4 +1,4 @@
-# iOS Interview Questions & Important Concepts
+# iOS Important Concepts
 
 A comprehensive collection of iOS development topics, concepts, and best practices for interview preparation and continuous learning.
 

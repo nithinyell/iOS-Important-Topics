@@ -5,7 +5,7 @@
 | Question               | Story                             | Memory Flow                                                       |
 | ---------------------- | --------------------------------- | ----------------------------------------------------------------- |
 | Shifting Priorities    | P1 issue mid-sprint               | Impact → Trade-off → Align → Execute → Communicate → Ship         |
-| Technical Disagreement | Different architecture approaches | Listen → Criteria → Options → Evidence → Decide → Commit          |
+| Technical Disagreement | Different architecture approaches(inmemory cache vs full big solution with AES_GCM encryption) | Listen → Criteria → Options → Evidence → Decide → Commit          |
 | Challenging Problem    | Dashboard performance             | Measure → Bottleneck → Collaborate → Refactor → Measure → Monitor |
 | Mistake / Failure      | Over-engineered solution          | Complexity → Recognize → Simplify → Learn                         |
 | Helping / Mentoring    | Struggling teammate               | Understand → Coach → Ownership → Check-in → Independence          |

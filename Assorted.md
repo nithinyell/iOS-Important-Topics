@@ -22,11 +22,11 @@
 - Lable is used for Screen reading (Voice Over)
 - Id is used for identifying UI elements for UI testing
 
-## Dynaminc vs Static Dispatch
+## Static vs Dynaminc Dispatch
 - Static dispatch, also known as `early binding`, occurs at compile time.
 - Dynamic dispatch, also known as `late binding`, occurs at runtime.
 
-## Dynamic vs Static Libraries
+## Static vs Dynamic Libraries
 - A static library is compiled and linked with the application code at compile time.
 - A dynamic library is compiled separately from the application and linked at runtime.
 

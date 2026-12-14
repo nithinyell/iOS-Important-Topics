@@ -127,7 +127,7 @@ Class:
     *   Enums have raw values associated to each member
 
         ```
-        enum direction {
+        enum direction: Int {
             case up = 1
             case down
             case right
